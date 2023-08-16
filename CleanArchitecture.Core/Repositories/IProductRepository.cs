@@ -6,7 +6,8 @@ using System.Threading.Tasks;
 
 namespace CleanArchitecture.Core.Repositories
 {
-    internal interface IProductRepository
+     public interface IProductRepository
     {
+
     }
 }
